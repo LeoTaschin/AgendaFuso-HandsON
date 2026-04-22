@@ -70,8 +70,7 @@ dotnet run
 
 ## 👥 Membros
 
-- **[Seu Nome]** — RM: XXXXXX
-- **[Nome do colega]** — RM: XXXXXX
+- **[Leonardo Ceschim Taschin]** — RM: 554583
 
 ---
 
